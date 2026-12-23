@@ -43,5 +43,10 @@ python -m ipykernel install --user --name deeplearning
 The Encoder/Decoder model related notebooks are in [Rep-Learning](rep-learning) directory.
 
 
+## Time Series Learning
+Use of stock data with Open, High, Low, Close, Volumn to engineer the feature and learn using LSTM.
+I used synthetic data and single layer LSTM network.  [DeepLearning/time-series](time-series)
+
+
 ---
 __Note__: This list will gradually grow.  Hopefully in 2-3 months :-)
