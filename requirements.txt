@@ -2,6 +2,7 @@
 torch
 torchvision
 numpy
+pandas
 
 # for notebook
 jupyter
